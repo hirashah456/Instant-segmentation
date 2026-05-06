@@ -42,7 +42,7 @@ instant-segmentation/
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/<your-username>/instant-segmentation.git
+git clone https://github.com/hirashah456/instant-segmentation.git
 cd instant-segmentation
 ```
 
