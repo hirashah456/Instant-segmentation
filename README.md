@@ -28,8 +28,7 @@ instant-segmentation/
 ├── notebooks/
 │   └── instant_segmentation.ipynb   # Main experiment notebook
 ├── scripts/
-│   └── run_segmentation.py          # Standalone inference script
-├── outputs/                         # Saved visualizations (gitignored)
+│   └── run_segmentation.py          # Standalone inference script                        
 ├── requirements.txt
 ├── .gitignore
 └── README.md
