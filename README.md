@@ -1,4 +1,4 @@
-# 🔬 Instant Instance Segmentation
+# 🔬  Instance Segmentation
 
 A comparative study of instance segmentation models — **Mask R-CNN (torchvision)** and **Detectron2** — evaluated on the [Oxford-IIIT Pet Dataset](https://www.robots.ox.ac.uk/~vgg/data/pets/).
 
